@@ -2,7 +2,7 @@
 
 Official Clip IndeX software downloads.
 
-## Latest: v1.038 (closed test build)
+## Latest: v1.039 (closed test build)
 
 **[Download ClipIndex-Setup.exe](https://github.com/Arm1tag/ClipIndex-Downloads/releases/latest/download/ClipIndex-Setup.exe)** (Windows 10/11, 70 MB)
 
